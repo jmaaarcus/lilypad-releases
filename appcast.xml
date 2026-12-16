@@ -7,6 +7,15 @@
         <language>en</language>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 16 Dec 2026 23:09:28 +0700</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-3/Lilypad.zip" length="5181555" type="application/octet-stream" sparkle:edSignature="qRR1SWr08dq6fu5a2IAYUDO8cbOa8dsvSlgAcHYN42P3HKSXuZr3ag0MrrBlPOFBsaNF2I5RtlAY4JAgADy0DQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 16 Dec 2026 16:27:15 +0700</pubDate>
             <sparkle:version>2</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
