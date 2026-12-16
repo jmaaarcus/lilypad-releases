@@ -6,6 +6,16 @@
         <description>Public Lilypad for Mac releases.</description>
         <language>en</language>
         <item>
+            <title>Lilypad 1.0 (4)</title>
+            <description sparkle:format="plain-text">The updated Terms of Service and Privacy Policy explain how Pro purchases, renewals and refunds work on Mac and iPad. They also cover iCloud sync, payment records and account deletion. You can read both documents in Lilypad Settings.</description>
+            <pubDate>Thu, 17 Dec 2026 00:05:22 +0700</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-4/Lilypad.zip" length="5182368" type="application/octet-stream" sparkle:edSignature="YLGYkTbIvHPUkD3yhE/VmKXayy/yhCKG5tCvNBBkG5Y5sSAP+EeNpfR+rmpF9NVPVAvhZKrSo5IE/gZYWjBGAw=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Wed, 16 Dec 2026 23:09:28 +0700</pubDate>
             <sparkle:version>3</sparkle:version>
