@@ -1,9 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Lilypad for Mac updates</title>
-    <link>https://github.com/jmaaarcus/lilypad-releases</link>
-    <description>Public Lilypad for Mac releases.</description>
-    <language>en</language>
-  </channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Lilypad for Mac updates</title>
+        <link>https://github.com/jmaaarcus/lilypad-releases</link>
+        <description>Public Lilypad for Mac releases.</description>
+        <language>en</language>
+        <item>
+            <title>1.0</title>
+            <pubDate>Wed, 16 Dec 2026 16:27:15 +0700</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-2/Lilypad.zip" length="5390797" type="application/octet-stream" sparkle:edSignature="sGnysV6zqCMWAqZPRPlBZSeiGcUs4rr83cftJrcwpR4S10FH5pXFwdin/1BvRD3TVI+rls3eljCbWEzvHoU9Cw=="/>
+        </item>
+    </channel>
 </rss>
