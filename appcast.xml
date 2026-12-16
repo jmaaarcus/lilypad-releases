@@ -6,6 +6,16 @@
         <description>Public Lilypad for Mac releases.</description>
         <language>en</language>
         <item>
+            <title>Lilypad 1.0 (6)</title>
+            <description sparkle:format="plain-text">Long point names now fit in the shape editor. Find stays readable in smaller windows. Settings shows when your Pro period ends, and Restore Purchases now distinguishes a pending payment from a missing plan.</description>
+            <pubDate>Thu, 17 Dec 2026 02:24:00 +0700</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-6/Lilypad.zip" length="5210870" type="application/octet-stream" sparkle:edSignature="FDV0OBIcsXB9CZfG4+LEVAwaAeUryKBNCml13+gbxtY8P8MYrXBkVJZtIx9+8aAUdy8cIdw9Kc1yOXAne1PMBg=="/>
+        </item>
+        <item>
             <title>Lilypad 1.0 (5)</title>
             <description sparkle:format="plain-text">Right-click or hold a selection for a shorter Lasso menu. Click handwriting to play linked audio, or drag to move your selection. PDF indexing no longer closes the menu.</description>
             <pubDate>Thu, 17 Dec 2026 01:08:58 +0700</pubDate>
