@@ -6,6 +6,16 @@
         <description>Public Lilypad for Mac releases.</description>
         <language>en</language>
         <item>
+            <title>Lilypad 1.1 (7)</title>
+            <description sparkle:format="plain-text">Organize notebooks in folders, read and annotate two pages side by side, and choose your tools in Packs. Explore references, link LaTeX source files, and look up words directly from a PDF.</description>
+            <pubDate>Mon, 21 Dec 2026 00:27:33 +0700</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.1-7/Lilypad.zip" length="7568620" type="application/octet-stream" sparkle:edSignature="vEGBNAFEWDPxFX7MALUXoWlDK8fAE4VleEu8NUtBz6j4OlA1h9fG2WaSCExosPmG+kCsy4M+JRL5utcJT9ENDw==" />
+        </item>
+        <item>
             <title>Lilypad 1.0 (6)</title>
             <description sparkle:format="plain-text">Long point names now fit in the shape editor. Find stays readable in smaller windows. Settings shows when your Pro period ends, and Restore Purchases now distinguishes a pending payment from a missing plan.</description>
             <pubDate>Thu, 17 Dec 2026 02:24:00 +0700</pubDate>
@@ -13,7 +23,7 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-6/Lilypad.zip" length="5210870" type="application/octet-stream" sparkle:edSignature="FDV0OBIcsXB9CZfG4+LEVAwaAeUryKBNCml13+gbxtY8P8MYrXBkVJZtIx9+8aAUdy8cIdw9Kc1yOXAne1PMBg=="/>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-6/Lilypad.zip" length="5210870" type="application/octet-stream" sparkle:edSignature="FDV0OBIcsXB9CZfG4+LEVAwaAeUryKBNCml13+gbxtY8P8MYrXBkVJZtIx9+8aAUdy8cIdw9Kc1yOXAne1PMBg==" />
         </item>
         <item>
             <title>Lilypad 1.0 (5)</title>
@@ -23,7 +33,7 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-5/Lilypad.zip" length="5198320" type="application/octet-stream" sparkle:edSignature="MB2YAWHL2G5V8s162D2pLCL1iEc6qYyogaYocPvkqJiWXXwEgkg7XXOIo3K4alSWj8Avx6BCxgOtkClcVJBJBA=="/>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-5/Lilypad.zip" length="5198320" type="application/octet-stream" sparkle:edSignature="MB2YAWHL2G5V8s162D2pLCL1iEc6qYyogaYocPvkqJiWXXwEgkg7XXOIo3K4alSWj8Avx6BCxgOtkClcVJBJBA==" />
         </item>
         <item>
             <title>Lilypad 1.0 (4)</title>
@@ -33,7 +43,7 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-4/Lilypad.zip" length="5182368" type="application/octet-stream" sparkle:edSignature="YLGYkTbIvHPUkD3yhE/VmKXayy/yhCKG5tCvNBBkG5Y5sSAP+EeNpfR+rmpF9NVPVAvhZKrSo5IE/gZYWjBGAw=="/>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-4/Lilypad.zip" length="5182368" type="application/octet-stream" sparkle:edSignature="YLGYkTbIvHPUkD3yhE/VmKXayy/yhCKG5tCvNBBkG5Y5sSAP+EeNpfR+rmpF9NVPVAvhZKrSo5IE/gZYWjBGAw==" />
         </item>
         <item>
             <title>1.0</title>
@@ -42,7 +52,7 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-3/Lilypad.zip" length="5181555" type="application/octet-stream" sparkle:edSignature="qRR1SWr08dq6fu5a2IAYUDO8cbOa8dsvSlgAcHYN42P3HKSXuZr3ag0MrrBlPOFBsaNF2I5RtlAY4JAgADy0DQ=="/>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-3/Lilypad.zip" length="5181555" type="application/octet-stream" sparkle:edSignature="qRR1SWr08dq6fu5a2IAYUDO8cbOa8dsvSlgAcHYN42P3HKSXuZr3ag0MrrBlPOFBsaNF2I5RtlAY4JAgADy0DQ==" />
         </item>
         <item>
             <title>1.0</title>
@@ -51,7 +61,7 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-2/Lilypad.zip" length="5390797" type="application/octet-stream" sparkle:edSignature="sGnysV6zqCMWAqZPRPlBZSeiGcUs4rr83cftJrcwpR4S10FH5pXFwdin/1BvRD3TVI+rls3eljCbWEzvHoU9Cw=="/>
+            <enclosure url="https://github.com/jmaaarcus/lilypad-releases/releases/download/mac-1.0-2/Lilypad.zip" length="5390797" type="application/octet-stream" sparkle:edSignature="sGnysV6zqCMWAqZPRPlBZSeiGcUs4rr83cftJrcwpR4S10FH5pXFwdin/1BvRD3TVI+rls3eljCbWEzvHoU9Cw==" />
         </item>
     </channel>
 </rss>
